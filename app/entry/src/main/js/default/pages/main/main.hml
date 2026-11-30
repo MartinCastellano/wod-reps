@@ -1,0 +1,71 @@
+<stack class="screen">
+    <!-- Background: one layer per color, only the current one is shown -->
+    <div class="bg bg0" show="{{color0}}"></div>
+    <div class="bg bg1" show="{{color1}}"></div>
+    <div class="bg bg2" show="{{color2}}"></div>
+    <div class="bg bg3" show="{{color3}}"></div>
+    <div class="bg bg4" show="{{color4}}"></div>
+    <div class="bg bg5" show="{{color5}}"></div>
+    <div class="bg bg6" show="{{color6}}"></div>
+    <div class="bg bg7" show="{{color7}}"></div>
+    <div class="bg bg8" show="{{color8}}"></div>
+    <div class="bg bg9" show="{{color9}}"></div>
+    <div class="bg bg10" show="{{color10}}"></div>
+    <div class="bg bg11" show="{{color11}}"></div>
+
+    <!-- COUNTER -->
+    <text class="ex-label" show="{{showCount}}">{{exText}}</text>
+    <div class="pill pill-log" show="{{showCount}}"></div>
+    <image class="pill-log-icon" src="/common/images/list.png" show="{{showCount}}"></image>
+    <div class="digits" show="{{bigOn}}">
+        <image class="digit-big" src="{{big0}}" show="{{bigTwo}}"></image>
+        <image class="digit-big" src="{{big1}}"></image>
+    </div>
+    <div class="digits" show="{{smallOn}}">
+        <image class="digit-small" src="{{small0}}"></image>
+        <image class="digit-small" src="{{small1}}"></image>
+        <image class="digit-small" src="{{small2}}"></image>
+    </div>
+    <text class="reps-label" show="{{showCount}}">{{tReps}}</text>
+    <div class="pill pill-minus" show="{{showCount}}"></div>
+    <text class="pill-minus-text" show="{{showCount}}">-1</text>
+    <div class="pill pill-next" show="{{showCount}}"></div>
+    <text class="pill-next-text" show="{{showCount}}">{{tNext}}</text>
+
+    <!-- WOD LOG -->
+    <text class="log-title" show="{{showLog}}">WOD</text>
+    <div class="pill pill-lang" show="{{showLog}}"></div>
+    <text class="pill-lang-text" show="{{showLog}}">{{langCode}}</text>
+    <text class="row-name row0" show="{{showLog}}">{{name0}}</text>
+    <text class="row-reps row0" show="{{showLog}}">{{reps0}}</text>
+    <text class="row-name row1" show="{{showLog}}">{{name1}}</text>
+    <text class="row-reps row1" show="{{showLog}}">{{reps1}}</text>
+    <text class="row-name row2" show="{{showLog}}">{{name2}}</text>
+    <text class="row-reps row2" show="{{showLog}}">{{reps2}}</text>
+    <text class="row-name row3" show="{{showLog}}">{{name3}}</text>
+    <text class="row-reps row3" show="{{showLog}}">{{reps3}}</text>
+    <text class="row-name row4" show="{{showLog}}">{{name4}}</text>
+    <text class="row-reps row4" show="{{showLog}}">{{reps4}}</text>
+    <text class="row-name row5" show="{{showLog}}">{{name5}}</text>
+    <text class="row-reps row5" show="{{showLog}}">{{reps5}}</text>
+    <div class="divider" show="{{showLog}}"></div>
+    <text class="total-label" show="{{showLog}}">{{countText}}</text>
+    <text class="total-value" show="{{showLog}}">{{totalText}}</text>
+    <div class="pill pill-back" show="{{showLog}}"></div>
+    <text class="pill-back-text" show="{{showLog}}">{{tBack}}</text>
+    <div class="pill pill-reset" show="{{resetIdle}}"></div>
+    <div class="pill pill-reset-armed" show="{{resetArmed}}"></div>
+    <text class="pill-reset-text" show="{{showLog}}">{{resetText}}</text>
+
+    <!-- LANGUAGE (first launch, and from the WOD screen) -->
+    <text class="lang-title" show="{{showLang}}">IDIOMA · LANGUAGE</text>
+    <div class="pill lang-es" show="{{showLang}}"></div>
+    <text class="lang-es-text" show="{{showLang}}">ESPAÑOL</text>
+    <div class="pill lang-en" show="{{showLang}}"></div>
+    <text class="lang-en-text" show="{{showLang}}">ENGLISH</text>
+
+    <text class="err">{{errText}}</text>
+
+    <!-- One touch layer on top: the tapped point decides the action -->
+    <div class="touch" ontouchstart="press" onclick="tap"></div>
+</stack>
