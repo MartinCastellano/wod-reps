@@ -1,9 +1,9 @@
 {
   "app": {
-    "bundleName": "com.mcastellano.watchtest",
+    "bundleName": "com.mcastellano.wodreps",
     "vendor": "wodreps",
     "version": {
-      "code": 1000010,
+      "code": 1000011,
       "name": "1.2.0"
     },
     "apiVersion": {
